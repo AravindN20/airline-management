@@ -13,7 +13,7 @@ app.use(express.json());
 // Use the MONGO_URI from your .env file
 mongoose.connect(process.env.MONGO_URI)
     .then(() => console.log("MongoDB connected successfully"))
-    .catch(err => console.error("❌ Connection failed!", err));
+    .catch(err => console.error("Connection failed!", err));
 
 app.use('/api', airlineRoutes);
 
