@@ -1,4 +1,4 @@
-# Airline-Management
+# Flight Booking
 
 ## Technologies Used
 
